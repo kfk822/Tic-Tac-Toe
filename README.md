@@ -35,9 +35,8 @@ This project was developed using Visual Studio.
 
 ## Planned Improvements
 
-* Refactor the game loop for better readability
-* Separate game logic into functions
-* Improve input handling
+* Refactor win detection
+* Refactor game state management
 
 ## Purpose
 
